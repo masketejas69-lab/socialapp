@@ -9,7 +9,7 @@
     "dev": "nodemon server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "masketejas69-lab <masketejas69@gmail.com>",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

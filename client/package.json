@@ -1,6 +1,7 @@
 {
   "name": "client",
   "private": true,
+  "author": "masketejas69-lab <masketejas69@gmail.com>",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
